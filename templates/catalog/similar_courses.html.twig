@@ -1,0 +1,8 @@
+<div class="list-group">
+    {% for slug, course in courses %}
+        <a href="{{ path('app_catalog_view', {slug: slug}) }}" class="list-group-item list-group-item-action">
+            <h5 class="mb-1">{{ course.name | upper }}</h5>
+            <p class="mb-1">{{ course.synopsis }}</p>
+        </a>
+    {% endfor %}
+</div>
